@@ -3,7 +3,7 @@
 
 ---
 
-NOTA-CLI-Notes**
+NOTA-CLI-Notes
 
 A **terminal-first, local-first note-taking app** inspired by Meros. Fully keyboard-driven, with **semantic search, stacked notes, Vim-style editing**, and offline storage via IndexedDB.
 
